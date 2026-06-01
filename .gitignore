@@ -1,0 +1,7 @@
+*.env
+*.local.php
+.DS_Store
+Thumbs.db
+storage/*.log
+storage/leads.jsonl
+prompt_*.md
